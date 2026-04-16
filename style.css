@@ -1,0 +1,108 @@
+
+/* Estilos para el título principal */
+h1 {
+    color: #333;
+    font-size: 2.5em;
+    text-align: center;
+}
+
+/* Estilos para el párrafo descriptivo */
+p {
+    color: #666;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+/* Estilos para la imagen del header */
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 60%;
+    height: auto;
+}
+
+/* Estilos para la barra de navegación con botones */
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px auto;
+    flex-wrap: wrap;
+}
+
+/* Estilos para los botones de enlace */
+.btn-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #9d83da;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+/* Estilos para el hover de los botones */
+.btn-link:hover {
+    background-color: #8c6645;
+}
+
+/* Estilos para texto centrado */
+.centered {
+    text-align: center;
+}
+
+/* Estilos para la sección de videos */
+iframe {
+    display: block;
+    margin: 40px auto;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+}
+.card {
+    width: 350px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.card {
+    color: black;
+}
+
+.card p {
+    color: #333; /* negro suave más bonito */
+}
+
+.card img {
+    width: 100%;
+}
+
+.precio {
+    color: purple;
+    font-weight: bold;
+}
+
+/*pone horizontal las targetas y las centra*/
+.contenedor {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+footer {
+    background-color: #d51111;
+    color: white; /* mejor contraste */ ;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+footer p {
+    color: white;
+}
+
+body {
+    background-color: #EFE9DF;
+}
